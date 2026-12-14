@@ -3,6 +3,11 @@
 
 @import "{{ site.theme }}";
 
+// Marvin's "]" prompt before the site title, in place of the theme's "./"
+header h1:before {
+  content: "]";
+}
+
 // Links in a lighter shade of the hacker theme's green (#b5e853)
 a {
   color: #d4f59a;
