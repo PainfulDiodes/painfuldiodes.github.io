@@ -3,9 +3,17 @@
 
 @import "{{ site.theme }}";
 
-// Marvin's "]" prompt before the site title, in place of the theme's "./"
+// Marvin's "]" prompt in place of the theme's "./", hanging in the margin
+// so the title text aligns with the subtitle
+header h1 {
+  margin-left: 0;
+  position: relative;
+}
+
 header h1:before {
   content: "]";
+  position: absolute;
+  right: 100%;
 }
 
 // Links in a lighter shade of the hacker theme's green (#b5e853)
