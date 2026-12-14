@@ -3,23 +3,47 @@
 
 @import "{{ site.theme }}";
 
-// Marvin's "]" prompt in place of the theme's "./", hanging in the margin
-// so the title text aligns with the subtitle
+// A more vibrant green in place of the hacker theme's (#b5e853)
+$green: #b6fa2e;
+$green-glow: rgba(182, 250, 46, 0.1);
+
+header {
+  border-bottom-color: $green;
+}
+
+// No "./" prompt before the site title, and the title aligned with the
+// subtitle (the theme pulls it 40px left so the prompt hangs outside)
 header h1 {
   margin-left: 0;
-  position: relative;
 }
 
 header h1:before {
-  content: "]";
-  position: absolute;
-  right: 100%;
+  content: none;
 }
 
-// Links in a lighter shade of the hacker theme's green (#b5e853)
+header h1,
+h1, h2, h3, h4, h5, h6 {
+  color: $green;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1), 0 0 5px $green-glow, 0 0 10px $green-glow;
+}
+
+pre {
+  color: $green;
+}
+
+th,
+hr {
+  border-bottom-color: $green;
+}
+
+hr {
+  color: $green;
+}
+
+// Links in a lighter shade of the green
 a {
-  color: #d4f59a;
-  text-shadow: 0 0 5px rgba(181, 232, 83, 0.5);
+  color: #d9fc92;
+  text-shadow: 0 0 5px rgba(182, 250, 46, 0.5);
 }
 
 // ">" text bullets in place of the theme's ">>" bullet image
@@ -29,5 +53,5 @@ ul li {
 }
 
 ul li::marker {
-  color: #b5e853;
+  color: $green;
 }
