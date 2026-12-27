@@ -1,10 +1,8 @@
-<!-- IMAGE: Me at the bench with a breadboard build (about_bench.jpg) -->
-
 I'm Stephen Willcock. In my spare time I design and build electronics under the name PainfulDiodes: experiments, projects with Arduinos, Raspberry Pis and Picos, and above all 8-bit computers.
 
 I got into electronics as a child through short-wave radio, and from there to 8-bit computers. My interest in digital electronics was mostly theoretical at first, though I did own a Z80-based Sharp MZ-80B computer and wrote some programs for it in BASIC. Towards the end of my time at school I used a 6502-based Apple II extensively, building hardware add-ons and writing programs in BASIC with some machine code.
 
-My career took me into business software, where I've spent decades driving innovation, designing systems and leading teams; I'm currently working as a Chief Architect. During COVID I came back to electronics through Arduino, and in 2024 I started prototyping a Z80 computer on breadboards, which I retrospectively called BreadZed80.
+My [career took me into business software](https://stephenwillcock.com), where I've spent decades driving innovation, designing systems and leading teams; I'm currently working as a Chief Architect. During COVID I came back to electronics through Arduino, and in 2024 I started prototyping a Z80 computer on breadboards, which I retrospectively called BreadZed80.
 
 I transformed that breadboard concept into my first PCB, BeanZee, a Z80 computer board, at the end of 2024, and over the two years since it has grown into a family of boards. BeanZee can still be used standalone, but it can also sit on top of BeanBoard: a keyboard, LCD display and GPIO board. BeanBoardSPI adds a TFT display and flash cartridge storage.
 
